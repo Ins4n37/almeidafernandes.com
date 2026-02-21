@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alessandro Fernandes — Coordenador de Operação</title>
+  <meta name="description" content="Site pessoal e currículo online de Alessandro Fernandes — liderança em Service Desk, Gestão de Incidentes e Operação." />
+  <meta property="og:title" content="Alessandro Fernandes — Coordenador de Operação" />
+  <meta property="og:description" content="Trajetória, experiência, skills e contato." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <a class="skip" href="#conteudo">Pular para conteúdo</a>
+
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a class="brand" href="#topo" aria-label="Voltar ao topo">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">Alessandro</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav__toggleIcon" aria-hidden="true"></span>
+          <span class="sr">Abrir menu</span>
+        </button>
+
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="#sobre" data-nav>Sobre</a></li>
+          <li><a class="nav__link" href="#experiencia" data-nav>Experiência</a></li>
+          <li><a class="nav__link" href="#cases" data-nav>Cases</a></li>
+          <li><a class="nav__link" href="#skills" data-nav>Skills</a></li>
+          <li><a class="nav__link" href="#certificacoes" data-nav>Certificações</a></li>
+          <li><a class="nav__link" href="#formacao" data-nav>Formação</a></li>
+          <li><a class="nav__link" href="#contato" data-nav>Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="iconBtn" id="themeToggle" type="button" aria-label="Alternar tema">
+          <i data-lucide="moon" class="lucide"></i>
+        </button>
+        <a class="btn btn--ghost" href="#" onclick="alert('Substitua este link pelo seu PDF do currículo.'); return false;">
+          Baixar CV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="pill">
+            <i data-lucide="sparkles" class="lucide"></i>
+            Coordenador de Operação • Service Desk • Gestão de Incidentes
+          </p>
+
+          <h1 class="h1">
+            Alessandro <span class="grad">Fernandes</span>
+          </h1>
+
+          <p class="lead">
+            Experiência em liderança, atuando em suporte técnico, infraestrutura e coordenação de equipes e projetos.
+            Abordagem prática e estratégica na resolução de problemas, com foco em melhoria contínua, ITIL e indicadores (SLA/KPI).
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#contato">
+              <i data-lucide="send" class="lucide"></i>
+              Fale comigo
+            </a>
+            <a class="btn btn--ghost" href="#experiencia">
+              <i data-lucide="arrow-down" class="lucide"></i>
+              Ver experiência
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <a class="meta" href="mailto:alessandro@almeidafernandes.com">
+              <i data-lucide="mail" class="lucide"></i>
+              alessandro@almeidafernandes.com
+            </a>
+            <a class="meta" href="https://wa.me/5511989221615" target="_blank" rel="noreferrer">
+              <i data-lucide="message-circle" class="lucide"></i>
+              (11) 98922-1615
+            </a>
+            <a class="meta" href="https://www.linkedin.com/in/alessandro-fernandes-489b4934/" target="_blank" rel="noreferrer">
+              <i data-lucide="linkedin" class="lucide"></i>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__card reveal">
+          <div class="profile">
+            <!-- FOTO:
+              Crie uma pasta "assets" e coloque sua foto como:
+              assets/minha-foto.jpg
+            -->
+            <div class="profile__imgWrap">
+              <img class="profile__img" src="assets/minha-foto.jpg" alt="Foto de Alessandro Fernandes"
+                   onerror="this.style.display='none'; document.getElementById('profileFallback').style.display='grid';" />
+              <div class="profile__fallback" id="profileFallback" aria-hidden="true">AF</div>
+            </div>
+
+            <div class="profile__info">
+              <h2 class="h3">Resumo rápido</h2>
+              <ul class="checklist">
+                <li><i data-lucide="check" class="lucide"></i> Liderança e comunicação</li>
+                <li><i data-lucide="check" class="lucide"></i> ITIL, SLA e KPI</li>
+                <li><i data-lucide="check" class="lucide"></i> Gestão de incidentes e crises</li>
+                <li><i data-lucide="check" class="lucide"></i> Microsoft 365 / Azure Entra / Intune</li>
+              </ul>
+
+              <div class="chips">
+                <span class="chip">Inglês: Intermediário</span>
+                <span class="chip">Espanhol: Intermediário</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__kpi">+1000</div>
+              <div class="stat__label">Notebooks migrados (Win7→Win10)</div>
+            </div>
+            <div class="stat">
+              <div class="stat__kpi">+500</div>
+              <div class="stat__label">Rollout HDD→SSD</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Sobre</h2>
+          <p class="muted">Perfil com foco em execução, qualidade operacional e formação de equipes de alta performance.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3 class="h3">Trajetória</h3>
+            <p>
+              Atuação em diferentes frentes de TI — suporte, infraestrutura, governança e incidentes — evoluindo para liderança.
+              Conduzo rotinas e melhorias com base em ITIL/PDCA, fortalecendo comunicação entre times técnicos e áreas de negócio,
+              e buscando uma experiência consistente para o usuário.
+            </p>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Meu estilo de liderança</h3>
+            <p>
+              Comunicação clara, empatia e senso de dono. Valorizo ambiente motivacional, feedback contínuo e processos simples,
+              com indicadores que orientam decisões e priorização.
+            </p>
+            <div class="mini">
+              <span class="mini__item"><i data-lucide="users" class="lucide"></i> Pessoas</span>
+              <span class="mini__item"><i data-lucide="shield" class="lucide"></i> Confiabilidade</span>
+              <span class="mini__item"><i data-lucide="bar-chart-3" class="lucide"></i> Métricas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Experiência</h2>
+          <p class="muted">Timeline com responsabilidades e foco em impacto operacional.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="titem reveal">
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__content card">
+              <div class="titem__top">
+                <h3 class="h3">SGS do Brasil — Coordenador de Service Desk</h3>
+                <span class="tag">Jan/2025 – Mai/2025</span>
+              </div>
+              <ul class="bullets">
+                <li>Liderança de equipes Service Desk / Field Service (N1/N2/N3), treinamentos, metas e SLA.</li>
+                <li>Gestão de incidentes e problemas: resposta rápida, causa raiz, documentação e encerramento.</li>
+                <li>Melhoria contínua (ITIL/PDCA), automação e padronização; acompanhamento de KPI/SLA.</li>
+                <li>Atendimento VIP a diretores/gerentes e atuação em cenários de crise.</li>
+                <li>Apoio a Asset Management e iniciativas de infraestrutura e transformação digital.</li>
+              </ul>
+              <div class="stack">
+                <span class="badge">Azure Entra ID</span><span class="badge">Intune/Autopilot</span><span class="badge">ServiceNow</span>
+                <span class="badge">Teams Workflow</span><span class="badge">SharePoint</span><span class="badge">Power BI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="titem reveal">
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__content card">
+              <div class="titem__top">
+                <h3 class="h3">Consultor de Suporte Técnico</h3>
+                <span class="tag">Ago/2021 – Nov/2024</span>
+              </div>
+              <ul class="bullets">
+                <li>Foco em onboarding/offboarding, melhoria contínua e sustentação de rotinas de suporte.</li>
+                <li>Documentação (ITs), CMDB, comunicados e qualidade orientada a KPIs.</li>
+                <li>Gestão de ativos e licenças, logística e padronização de processos.</li>
+              </ul>
+              <div class="stack">
+                <span class="badge">M365 Admin</span><span class="badge">SharePoint Admin</span><span class="badge">Power Automate</span>
+                <span class="badge">Planner</span><span class="badge">Teams Workflow</span><span class="badge">Power BI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="titem reveal">
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__content card">
+              <div class="titem__top">
+                <h3 class="h3">Cartão Elo — Gestão de Incidentes e Crises</h3>
+                <span class="tag">Abr/2020 – Ago/2021</span>
+              </div>
+              <ul class="bullets">
+                <li>Ponto focal do incidente: comunicação entre times técnicos e negócio.</li>
+                <li>Criação e condução de War Room; acionamento de especialistas em incidentes críticos.</li>
+                <li>PDCA, revisão de SLAs e foco em TMR/MTTR com NOC.</li>
+              </ul>
+              <div class="stack">
+                <span class="badge">ServiceNow</span><span class="badge">Zabbix</span><span class="badge">Grafana</span>
+                <span class="badge">Kibana</span><span class="badge">Graylog</span><span class="badge">Control-M</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="titem reveal">
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__content card">
+              <div class="titem__top">
+                <h3 class="h3">Experiências anteriores</h3>
+                <span class="tag">2015 – 2020</span>
+              </div>
+              <ul class="bullets">
+                <li>Coordenador de Suporte de TI (Mar/2018 – Abr/2020)</li>
+                <li>Analista de Infraestrutura (Out/2015 – Mar/2018)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Cases & Entregas</h2>
+          <p class="muted">Iniciativas que reforçam eficiência, padronização e qualidade de atendimento.</p>
+        </div>
+
+        <div class="cards3">
+          <article class="card reveal">
+            <h3 class="h3">Migração Windows 7 → Windows 10</h3>
+            <p class="muted">Rollout em larga escala.</p>
+            <div class="kpi"><i data-lucide="laptop" class="lucide"></i> +1000 notebooks</div>
+            <ul class="bullets small">
+              <li>Planejamento e execução do rollout.</li>
+              <li>Padronização e suporte à transição.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">Rollout HDD → SSD</h3>
+            <p class="muted">Modernização do parque e ganho de performance.</p>
+            <div class="kpi"><i data-lucide="hard-drive" class="lucide"></i> +500 notebooks</div>
+            <ul class="bullets small">
+              <li>Logística e coordenação com times de suporte.</li>
+              <li>Melhoria da experiência do usuário.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">CMDB, ITIL e Workflows</h3>
+            <p class="muted">Processos e governança para escala.</p>
+            <ul class="bullets small">
+              <li>Implantação e reestruturação de CMDB.</li>
+              <li>Revisão/implantação de ITIL, BPM e workflow de suporte.</li>
+              <li>Matriz RACI e matriz de escalation.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">War Room & Crise</h3>
+            <p class="muted">Resposta coordenada a incidentes críticos.</p>
+            <ul class="bullets small">
+              <li>Criação de War Room dedicada.</li>
+              <li>Acionamento de especialistas e comunicação com negócio.</li>
+              <li>PDCA para reduzir recorrência.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">RDS / Hyper-V / Backup</h3>
+            <p class="muted">Infra para continuidade e produtividade.</p>
+            <ul class="bullets small">
+              <li>Migração de Citrix para RDS Microsoft.</li>
+              <li>Hyper-V: VMs, réplicas e backups.</li>
+              <li>Implantação de Veeam e rotinas de checklist.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="h3">Colaboração (M365)</h3>
+            <p class="muted">Adoção e treinamento com processos.</p>
+            <ul class="bullets small">
+              <li>Implantação de SharePoint/Teams/OneDrive/Office 365 para suporte e treinamento.</li>
+              <li>Padronização de comunicação de TI para áreas de negócio.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Stack & Skills</h2>
+          <p class="muted">Organizado por áreas para leitura rápida.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3 class="h3">Gestão & Governança</h3>
+            <div class="badges">
+              <span class="badge">ITIL</span><span class="badge">SLA</span><span class="badge">KPI</span><span class="badge">CMDB</span>
+              <span class="badge">PDCA</span><span class="badge">Escalation</span><span class="badge">RACI</span><span class="badge">OKR</span>
+              <span class="badge">Gestão de Crise</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Microsoft & Cloud</h3>
+            <div class="badges">
+              <span class="badge">Azure Entra ID</span><span class="badge">M365 Admin</span><span class="badge">SharePoint</span>
+              <span class="badge">Intune</span><span class="badge">Autopilot</span><span class="badge">Power Automate</span>
+              <span class="badge">Planner</span><span class="badge">Teams Workflow</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Observabilidade</h3>
+            <div class="badges">
+              <span class="badge">Zabbix</span><span class="badge">Grafana</span><span class="badge">Kibana</span><span class="badge">Graylog</span>
+              <span class="badge">Nimsoft</span><span class="badge">Introscope</span><span class="badge">PRTG</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Infra & Redes</h3>
+            <div class="badges">
+              <span class="badge">Windows Server (RDS)</span><span class="badge">Hyper-V</span><span class="badge">Veeam</span>
+              <span class="badge">Cisco Switches</span><span class="badge">Fortinet Firewall</span>
+              <span class="badge">Storage IBM</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">ITSM & Operação</h3>
+            <div class="badges">
+              <span class="badge">ServiceNow</span><span class="badge">Gestão de Incidentes</span><span class="badge">Problemas</span>
+              <span class="badge">Mudanças</span><span class="badge">Atendimento VIP</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">BI</h3>
+            <div class="badges">
+              <span class="badge">Power BI</span><span class="badge">Dashboards</span><span class="badge">Relatórios</span>
+              <span class="badge">Excel/SQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICAÇÕES -->
+    <section class="section" id="certificacoes">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Certificações</h2>
+          <p class="muted">Validações e formações complementares.</p>
+        </div>
+
+        <div class="cards3">
+          <article class="card reveal">
+            <div class="row">
+              <i data-lucide="badge-check" class="lucide"></i>
+              <div>
+                <h3 class="h3">ITIL V3</h3>
+                <p class="muted">AXELOS — 2016</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="row">
+              <i data-lucide="badge-check" class="lucide"></i>
+              <div>
+                <h3 class="h3">Microsoft Azure Fundamentals</h3>
+                <p class="muted">Ka Solutions — 2023</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="row">
+              <i data-lucide="badge-check" class="lucide"></i>
+              <div>
+                <h3 class="h3">Fast MBA Leading Teams</h3>
+                <p class="muted">Bureau Veritas — 2021</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Formação</h2>
+        </div>
+
+        <div class="card reveal">
+          <div class="row">
+            <i data-lucide="graduation-cap" class="lucide"></i>
+            <div>
+              <h3 class="h3">Sistemas de Informação</h3>
+              <p class="muted">Universidade Presbiteriana Mackenzie</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Contato</h2>
+          <p class="muted">Vamos conversar sobre operação, suporte, governança e melhorias.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card reveal">
+            <h3 class="h3">Canais</h3>
+            <div class="contactList">
+              <a class="contact" href="mailto:alessandro@almeidafernandes.com">
+                <i data-lucide="mail" class="lucide"></i>
+                <div>
+                  <div class="contact__title">E-mail</div>
+                  <div class="contact__value">alessandro@almeidafernandes.com</div>
+                </div>
+              </a>
+
+              <a class="contact" href="https://wa.me/5511989221615" target="_blank" rel="noreferrer">
+                <i data-lucide="message-circle" class="lucide"></i>
+                <div>
+                  <div class="contact__title">WhatsApp</div>
+                  <div class="contact__value">(11) 98922-1615</div>
+                </div>
+              </a>
+
+              <a class="contact" href="https://www.linkedin.com/in/alessandro-fernandes-489b4934/" target="_blank" rel="noreferrer">
+                <i data-lucide="linkedin" class="lucide"></i>
+                <div>
+                  <div class="contact__title">LinkedIn</div>
+                  <div class="contact__value">/alessandro-fernandes</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Mensagem rápida</h3>
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required minlength="2" placeholder="Seu nome" />
+                <small class="error" data-error-for="nome"></small>
+              </div>
+
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="seu@email.com" />
+                <small class="error" data-error-for="email"></small>
+              </div>
+
+              <div class="field">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required minlength="10" placeholder="Como posso ajudar?"></textarea>
+                <small class="error" data-error-for="mensagem"></small>
+              </div>
+
+              <button class="btn" type="submit">
+                <i data-lucide="send" class="lucide"></i>
+                Enviar (abre seu e-mail)
+              </button>
+              <p class="muted small">* Este formulário abre seu cliente de e-mail (sem backend).</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <button class="toTop" id="toTop" aria-label="Voltar ao topo">
+      <i data-lucide="arrow-up" class="lucide"></i>
+    </button>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Alessandro Fernandes</span>
+      <span class="muted">Operação • Service Desk • Incidentes</span>
+    </div>
+  </footer>
+</body>
+</html>
